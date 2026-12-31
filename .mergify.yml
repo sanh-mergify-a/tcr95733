@@ -1,0 +1,17 @@
+merge_protections:
+  - name: rule-f
+    if: true
+    success_conditions:
+      - author = @vrf95733
+  - name: rule-g
+    if: true
+    success_conditions:
+      - author = @vrg95733
+  - name: rule-h
+    if: true
+    success_conditions:
+      - author = @vrh95733
+  - name: rule-e
+    if: true
+    success_conditions:
+      - author = @vre95733
